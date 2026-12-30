@@ -15,7 +15,7 @@ jobs:
       - uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: '7.6.4'
-      - run: gradle build --no-daemon
+      - run: unzip -o '*.zip' -d projeto
         working-directory: projeto
       - uses: actions/upload-artifact@v4
         with:
