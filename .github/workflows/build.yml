@@ -6,6 +6,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: unzip -o '*.zip' -d projeto
+      - run: sed -i 's#repo.sk1er.club/repository/maven-releases#repo.essential.gg/repository/maven-public#' projeto/settings.gradle
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
